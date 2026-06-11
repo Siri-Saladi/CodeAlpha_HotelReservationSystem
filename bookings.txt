@@ -1,0 +1,3 @@
+BookingID | Name | Phone | RoomID | RoomType | Amount
+-----------------------------------------------------
+1 | Satyam | 9898989898 | 102 | Deluxe | 2000.0
